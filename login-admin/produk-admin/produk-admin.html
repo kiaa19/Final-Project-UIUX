@@ -1,0 +1,106 @@
+
+<?php
+session_start();
+
+if (!isset($_SESSION['admin'])) {
+    header("Location: ../login.php");
+    exit;
+}
+?>
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produk Admin - TJAP DAOEN</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="produk-container">
+
+        <!-- NAVBAR -->
+        <nav class="navbar">
+
+            <div class="navbar-brand">
+                ✦ TJAP DAOEN / PRODUK
+            </div>
+
+            
+<div class="navbar-menu">
+    <a href="../dashboard-admin/dashboard-admin.html">
+        Dashboard
+    </a>
+
+    <a href="/final-project-uiux/login-admin/login.html">
+        Logout
+    </a>
+</div>
+
+
+        </nav>
+
+        <!-- TABEL PRODUK -->
+        <section class="produk-section">
+
+            <table class="produk-table">
+
+                <thead>
+                    <tr>
+                        <th>Nama</th>
+                        <th>Kategori</th>
+                        <th>Harga</th>
+                        <th>Stok</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Robusta</td>
+                        <td>Robusta</td>
+                        <td>Rp 100.000</td>
+                        <td>25</td>
+                        <td><a href="#">Lihat</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>Arabica Wine</td>
+                        <td>Arabica</td>
+                        <td>Rp 85.000</td>
+                        <td>15</td>
+                        <td><a href="#">Lihat</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>Arabica Blue Mountain</td>
+                        <td>Arabica</td>
+                        <td>Rp 80.000</td>
+                        <td>20</td>
+                        <td><a href="#">Lihat</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>Arabica Original</td>
+                        <td>Arabica</td>
+                        <td>Rp 75.000</td>
+                        <td>20</td>
+                        <td><a href="#">Lihat</a></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

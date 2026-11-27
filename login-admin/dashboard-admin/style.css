@@ -1,0 +1,143 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #F9D9CD;
+    color: #21150F;
+    min-height: 100vh;
+}
+
+/* AREA DASHBOARD */
+.dashboard-container {
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px 7%;
+}
+
+/* NAVBAR */
+.dashboard-navbar {
+    width: 100%;
+    min-height: 48px;
+    background: #29170F;
+    color: white;
+    border-radius: 30px;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.dashboard-navbar h3 {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.dashboard-navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 11px;
+}
+
+/* KARTU DASHBOARD */
+.dashboard-card {
+    background: #FFF9F8;
+    width: 100%;
+    min-height: 157px;
+    border-radius: 17px;
+    padding: 22px;
+}
+
+.dashboard-card .subtitle {
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+.dashboard-card h1 {
+    font-size: 21px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.dashboard-card p {
+    font-size: 13px;
+    margin-bottom: 13px;
+}
+
+/* TOMBOL */
+.dashboard-buttons {
+    display: flex;
+    gap: 7px;
+}
+
+.dashboard-buttons a {
+    display: inline-block;
+    background: #29170F;
+    color: white;
+    text-decoration: none;
+    padding: 9px 13px;
+    border-radius: 25px;
+    font-size: 10px;
+    transition: .3s;
+}
+
+.dashboard-buttons a:hover {
+    background: #684331;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .dashboard-container {
+        padding: 15px;
+    }
+
+    .dashboard-navbar h3 {
+        font-size: 11px;
+    }
+
+    .dashboard-card h1 {
+        font-size: 18px;
+    }
+}
+body {
+    background-color: #F9D9CD !important;
+}
+
+/* NAVBAR DASHBOARD TJAP DAOEN */
+.navbar {
+    width: 100%;
+    min-height: 48px;
+    background-color: #29170F !important;
+    color: #FFFFFF;
+    border-radius: 30px;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* TULISAN TJAP DAOEN ADMIN */
+.navbar-brand {
+    color: #FFFFFF !important;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* TOMBOL LOGOUT */
+.navbar .logout {
+    color: #FFFFFF !important;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+}
+
+.navbar .logout:hover {
+    color: #F9C5B1 !important;
+}

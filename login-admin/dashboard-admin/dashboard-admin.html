@@ -1,0 +1,67 @@
+
+<?php
+session_start();
+
+if (!isset($_SESSION['admin'])) {
+    header("Location: ../login.php");
+    exit;
+}
+?>
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Admin TJAP DAOEN</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="dashboard-container">
+
+        <!-- NAVBAR -->
+        <nav class="navbar">
+            <div class="navbar-brand">
+                ✦ TJAP DAOEN ADMIN
+            </div>
+
+            <a href="../login.html" class="logout">
+                Logout
+            </a>
+        </nav>
+
+        <!-- DASHBOARD CARD -->
+        <section class="dashboard-card">
+
+            <p class="dashboard-label">Dashboard</p>
+
+            <h1>Selamat datang di Admin Panel.</h1>
+
+            <p class="total-produk">
+                Total produk saat ini: <strong>4</strong>
+            </p>
+
+            <div class="dashboard-buttons">
+
+                <a href="../produk-admin/produk-admin.html" class="btn">
+                    Kelola Produk
+                </a>
+
+                <a href="../../beranda/beranda.html" class="btn">
+                    Lihat Website
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

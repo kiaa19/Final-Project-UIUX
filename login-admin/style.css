@@ -1,0 +1,291 @@
+
+/* =================================
+   RESET
+================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f5f5;
+    color: #21150f;
+}
+
+/* =================================
+   LAYOUT LOGIN
+================================= */
+.login-container {
+    width: 100%;
+    min-height: 640px;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    overflow: hidden;
+}
+
+/* =================================
+   BAGIAN KIRI - FOTO KOPI
+================================= */
+.login-image {
+    position: relative;
+    min-height: 640px;
+
+    background-image: url('img/login-coffee.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: flex-end;
+}
+
+.image-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.65),
+        rgba(0, 0, 0, 0.05)
+    );
+}
+
+.image-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+    padding: 50px;
+    max-width: 600px;
+}
+
+.image-content h1 {
+    font-size: 38px;
+    font-weight: 600;
+    line-height: 1.15;
+    margin-bottom: 12px;
+}
+
+.image-content p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =================================
+   BAGIAN KANAN - FORM LOGIN
+================================= */
+.login-form-section {
+    background-color: #fde9e2 !important;
+    background-image: none !important;
+
+    min-height: 640px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 45px;
+}
+
+.login-content {
+    width: 100%;
+    max-width: 420px;
+    background: transparent;
+}
+
+/* =================================
+   LOGO
+================================= */
+.brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.brand img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.brand span {
+    font-size: 21px;
+    font-weight: 400;
+    color: #21150f;
+}
+
+/* =================================
+   ADMIN LABEL
+================================= */
+.admin-label {
+    background: #fff8f4;
+    color: #9b591c;
+    border-radius: 30px;
+    text-align: center;
+    padding: 7px;
+    font-size: 10px;
+    margin-bottom: 8px;
+}
+
+/* =================================
+   JUDUL LOGIN
+================================= */
+.login-content h2 {
+    font-size: 34px;
+    font-weight: 700;
+    text-align: center;
+    color: #100d0b;
+    margin-bottom: 8px;
+}
+
+.description {
+    font-size: 11px;
+    line-height: 1.6;
+    text-align: center;
+    color: #51443d;
+    margin-bottom: 25px;
+}
+
+/* =================================
+   INPUT FORM
+================================= */
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 7px;
+    color: #30231c;
+}
+
+.input-group input {
+    width: 100%;
+    height: 44px;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    padding: 0 18px;
+    background: #fff8f4;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+}
+
+.input-group input:focus {
+    box-shadow: 0 0 0 2px #c58a68;
+}
+
+/* =================================
+   REMEMBER & FORGOT PASSWORD
+================================= */
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0 15px;
+    gap: 10px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 10px;
+}
+
+.remember input {
+    accent-color: #29180f;
+}
+
+.form-options a {
+    color: #9b591c;
+    font-size: 10px;
+    text-decoration: none;
+}
+
+/* =================================
+   TOMBOL LOGIN
+================================= */
+.login-button {
+    width: 100%;
+    height: 43px;
+    border: none;
+    border-radius: 30px;
+    background: #29170f;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-button:hover {
+    background: #563421;
+}
+
+/* =================================
+   RESPONSIVE HP
+================================= */
+@media (max-width: 768px) {
+
+    .login-container {
+        grid-template-columns: 1fr;
+    }
+
+    .login-image {
+        min-height: 300px;
+    }
+
+    .image-content {
+        padding: 30px;
+    }
+
+    .image-content h1 {
+        font-size: 30px;
+    }
+
+    .login-form-section {
+        min-height: 550px;
+        padding: 30px 20px;
+    }
+
+    .login-content h2 {
+        font-size: 29px;
+    }
+}
+/* LAYOUT LOGIN */
+.login-container {
+    display: grid !important;
+    grid-template-columns: 1.2fr 1fr !important;
+    width: 100%;
+    min-height: 640px;
+}
+
+/* FOTO KIRI */
+.login-image {
+    background-image: url("img/login-coffee.jpg") !important;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 640px;
+    position: relative;
+}
+
+/* BAGIAN KANAN PEACH */
+.login-form-section {
+    background: #FDE9E2 !important;
+    background-image: none !important;
+    min-height: 640px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+/* FORM LOGIN */
+.login-content {
+    width: 100%;
+    max-width: 420px;
+}

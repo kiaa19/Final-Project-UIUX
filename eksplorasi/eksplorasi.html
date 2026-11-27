@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eksplorasi Kopi | Tjap Daoen</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ANNOUNCEMENT -->
+<div class="announcement">
+    <span>FRESHLY ROASTED COFFEE FROM BONDOWOSO</span>
+    <a href="#coffee">EXPLORE OUR COFFEE →</a>
+</div>
+
+<!-- HEADER -->
+<header class="main-header">
+
+    <a href="index.html" class="brand-logo">
+        <img src="img/logo-tjap.png" alt="Logo Tjap Daoen">
+
+        <div class="brand-name">
+            <h2>TJAP DAOEN</h2>
+            <p>COFFEE BAR BONDOWOSO</p>
+        </div>
+    </a>
+
+    <nav class="nav-menu">
+        <a href="../beranda/beranda.html">HOME</a>
+        <a href="../eksplorasi/eksplorasi.html" class="active">COFFEE</a>
+        <a href="../discovery/discovery.html">DISCOVERY</a>
+        <a href="../story/story.html">STORY</a>
+        <a href="../guide/guide.html">GUIDE</a>
+        <a href="../kontak/kontak.html">CONTACT</a>
+    </nav>
+
+    <a href="#contact" class="header-order">Order Coffee <span>↗</span></a>
+
+</header>
+
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+        <span class="hero-label">TASTE THE AUTHENTIC COFFEE</span>
+
+        <h1>Explore the<br>beans.</h1>
+
+        <p>
+            Temukan varian kopi pilihan Tjap Daoen
+            dari Bondowoso.
+        </p>
+    </div>
+
+</section>
+
+
+<!-- CATALOG -->
+<section class="catalog" id="coffee">
+
+    <div class="catalog-heading">
+        <div>
+            <span class="eyebrow">OUR COLLECTION</span>
+            <h2>Explore Our Coffee</h2>
+        </div>
+
+        <span class="product-count">04 PRODUCTS</span>
+    </div>
+
+    <!-- FILTER -->
+    <div class="catalog-tools" id="discovery">
+
+        <div class="filter-group">
+            <button class="filter-btn active" data-filter="all">ALL</button>
+            <button class="filter-btn" data-filter="arabica">ARABICA</button>
+            <button class="filter-btn" data-filter="robusta">ROBUSTA</button>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search coffee...">
+            <span>⌕</span>
+        </div>
+
+    </div>
+
+
+    <!-- PRODUCT CARDS -->
+    <div class="product-grid">
+
+        <article class="product-card"
+            data-category="arabica"
+            data-name="arabica original">
+
+            <img src="img/arabica-original.jpg"
+                 alt="Arabica Original">
+
+            <div class="product-card-info">
+                <small>ARABICA · 200 GR</small>
+                <h3>Arabica Original</h3>
+                <p>
+                    Karakter fruity dan aromatic,
+                    cocok dinikmati dengan berbagai metode seduh.
+                </p>
+                <strong>Rp85.000</strong>
+            </div>
+        </article>
+
+
+        <article class="product-card"
+            data-category="arabica"
+            data-name="arabica blue mountain">
+
+            <img src="img/arabica-blue-mountain.jpg"
+                 alt="Arabica Blue Mountain">
+
+            <div class="product-card-info">
+                <small>ARABICA · 200 GR</small>
+                <h3>Arabica Blue Mountain</h3>
+                <p>
+                    Karakter fruity dan smooth
+                    dengan aroma yang nyaman untuk dinikmati.
+                </p>
+                <strong>Rp100.000</strong>
+            </div>
+        </article>
+
+
+        <article class="product-card"
+            data-category="arabica"
+            data-name="arabica wine">
+
+            <img src="img/arabica-wine.jpg"
+                 alt="Arabica Wine">
+
+            <div class="product-card-info">
+                <small>ARABICA · 200 GR</small>
+                <h3>Arabica Wine</h3>
+                <p>
+                    Varian Arabica dengan karakter
+                    fruity yang khas dan distinctive.
+                </p>
+                <strong>Rp125.000</strong>
+            </div>
+        </article>
+
+
+        <article class="product-card"
+            data-category="robusta"
+            data-name="robusta">
+
+            <img src="img/robusta.jpg"
+                 alt="Robusta">
+
+            <div class="product-card-info">
+                <small>ROBUSTA · 500 GR</small>
+                <h3>Robusta</h3>
+                <p>
+                    Rasa lebih pahit dengan cita rasa
+                    kopi yang kuat dan karakter bold.
+                </p>
+                <strong>Rp75.000</strong>
+            </div>
+        </article>
+
+    </div>
+
+    <p class="no-result" id="noResult" hidden>
+        Produk kopi tidak ditemukan.
+    </p>
+
+
+    <!-- PRODUCT DETAILS -->
+    <div class="product-details" id="story">
+
+        <article class="detail-row">
+
+            <div class="detail-image">
+                <img src="img/arabica-original-detail.jpg" alt="Arabica Original">
+            </div>
+
+            <div class="detail-content">
+                <span class="eyebrow">TJAP DAOEN COLLECTION</span>
+                <h2>Arabica Original</h2>
+                <strong class="detail-price">Rp85.000</strong>
+
+                <p class="detail-description">
+                    Nikmati karakter fruity dan aromatic
+                    dari kopi Arabica pilihan Tjap Daoen.
+                    Memiliki cita rasa khas dan cocok
+                    untuk berbagai metode penyeduhan.
+                </p>
+
+                <div class="detail-specs">
+                    <div><small>WEIGHT</small><strong>200 GR</strong></div>
+                    <div><small>TYPE</small><strong>ARABICA</strong></div>
+                    <div><small>ORIGIN</small><strong>IJEN</strong></div>
+                </div>
+
+                <button class="detail-button"
+                    onclick="selectProduct('Arabica Original')">
+                    ORDER COFFEE ↗
+                </button>
+            </div>
+
+        </article>
+
+
+        <article class="detail-row">
+
+            <div class="detail-image">
+                <img src="img/arabica-blue-mountain.jpg"
+                     alt="Arabica Blue Mountain">
+            </div>
+
+            <div class="detail-content">
+                <span class="eyebrow">TJAP DAOEN COLLECTION</span>
+                <h2>Arabica Blue Mountain</h2>
+                <strong class="detail-price">Rp100.000</strong>
+
+                <p class="detail-description">
+                    Kopi Arabica dengan karakter fruity
+                    dan smooth. Memberikan pengalaman
+                    menikmati kopi dengan aroma nyaman
+                    dan cita rasa yang khas.
+                </p>
+
+                <div class="detail-specs">
+                    <div><small>WEIGHT</small><strong>200 GR</strong></div>
+                    <div><small>TYPE</small><strong>ARABICA</strong></div>
+                    <div><small>ORIGIN</small><strong>IJEN</strong></div>
+                </div>
+
+                <button class="detail-button"
+                    onclick="selectProduct('Arabica Blue Mountain')">
+                    ORDER COFFEE ↗
+                </button>
+            </div>
+
+        </article>
+
+
+        <article class="detail-row">
+
+            <div class="detail-image">
+                <img src="img/arabica-wine.jpg" alt="Arabica Wine">
+            </div>
+
+            <div class="detail-content">
+                <span class="eyebrow">TJAP DAOEN COLLECTION</span>
+                <h2>Arabica Wine</h2>
+                <strong class="detail-price">Rp125.000</strong>
+
+                <p class="detail-description">
+                    Varian kopi Arabica dengan karakter
+                    fruity yang distinctive. Pilihan tepat
+                    untuk penikmat kopi yang ingin merasakan
+                    karakter rasa berbeda.
+                </p>
+
+                <div class="detail-specs">
+                    <div><small>WEIGHT</small><strong>200 GR</strong></div>
+                    <div><small>TYPE</small><strong>ARABICA</strong></div>
+                    <div><small>ORIGIN</small><strong>IJEN</strong></div>
+                </div>
+
+                <button class="detail-button"
+                    onclick="selectProduct('Arabica Wine')">
+                    ORDER COFFEE ↗
+                </button>
+            </div>
+
+        </article>
+
+
+        <article class="detail-row">
+
+            <div class="detail-image">
+                <img src="img/robusta.jpg" alt="Robusta">
+            </div>
+
+            <div class="detail-content">
+                <span class="eyebrow">TJAP DAOEN COLLECTION</span>
+                <h2>Robusta</h2>
+                <strong class="detail-price">Rp75.000</strong>
+
+                <p class="detail-description">
+                    Memiliki rasa lebih pahit, kuat,
+                    dan bold. Cocok bagi penikmat kopi
+                    yang menyukai cita rasa intens.
+                </p>
+
+                <div class="detail-specs">
+                    <div><small>WEIGHT</small><strong>500 GR</strong></div>
+                    <div><small>TYPE</small><strong>ROBUSTA</strong></div>
+                    <div><small>ORIGIN</small><strong>IJEN</strong></div>
+                </div>
+
+                <button class="detail-button"
+                    onclick="selectProduct('Robusta')">
+                    ORDER COFFEE ↗
+                </button>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+
+    <div class="contact-left">
+
+        <span class="eyebrow">GET IN TOUCH</span>
+        <h2>Order your<br>coffee.</h2>
+
+        <p class="contact-description">
+            Untuk informasi produk, pemesanan, atau kolaborasi,
+            kamu bisa menghubungi kami melalui kontak di bawah.
+        </p>
+
+        <div class="contact-list">
+
+            <div class="contact-item">
+                <div>
+                    <small>WHATSAPP</small>
+                    <p>+62 812-3483-336</p>
+                </div>
+                <a href="https://wa.me/628123483336">CHAT NOW ↗</a>
+            </div>
+
+            <div class="contact-item">
+                <div>
+                    <small>INSTAGRAM</small>
+                    <p>@tjab_daoen</p>
+                </div>
+                <a href="https://instagram.com/tjab_daoen">FOLLOW US ↗</a>
+            </div>
+
+            <div class="contact-item">
+                <div>
+                    <small>TIKTOK</small>
+                    <p>@tjab_daoen</p>
+                </div>
+                <a href="https://tiktok.com/@tjab_daoen">WATCH US ↗</a>
+            </div>
+
+            <div class="contact-item">
+                <div>
+                    <small>EMAIL</small>
+                    <p>tjabdaoen@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <div>
+                    <small>LOCATION</small>
+                    <p>
+                        Tamansari Indah, Tamansari,
+                        Kec. Bondowoso, Kabupaten Bondowoso,
+                        Jawa Timur 68216
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ORDER FORM -->
+    <div class="form-card" id="guide">
+
+        <span class="eyebrow">ORDER / INQUIRY</span>
+        <h3>Pesan kopi<br>langsung.</h3>
+
+        <p class="form-description">
+            Isi data singkat di bawah, lalu klik tombol
+            untuk melanjutkan pesanan melalui WhatsApp.
+        </p>
+
+        <form id="orderForm">
+
+            <div class="form-group">
+                <label for="customerName">Nama</label>
+                <input type="text" id="customerName"
+                    placeholder="Nama kamu" required>
+            </div>
+
+            <div class="form-group">
+                <label for="customerEmail">Email (Opsional)</label>
+                <input type="email" id="customerEmail"
+                    placeholder="nama@gmail.com">
+            </div>
+
+            <div class="form-group">
+                <label for="orderMessage">Pesanan / pesan</label>
+                <textarea id="orderMessage" rows="3"
+                    placeholder="Contoh: saya mau pesan Arabica Blue Mountain 2 pcs"
+                    required></textarea>
+            </div>
+
+            <button type="submit" class="submit-order">
+                KIRIM VIA WHATSAPP ↗
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="main-footer">
+    <div class="footer-left">
+        <h2>TJAP DAOEN</h2>
+        <p>COFFEE BAN - BONDOWOSO</p>
+    </div>
+
+    <div class="footer-center">
+        <p>©2026 Tjap Daoen Coffee from East Java</p>
+    </div>
+
+    <div class="footer-right">
+        <span class="footer-heading">FOLLOW TJAP DAOEN</span>
+
+        <div class="footer-social">
+            <a href="https://instagram.com/tjab_daoen" target="_blank">Instagram ↗</a>
+            <a href="https://tiktok.com/@tjab_daoen" target="_blank">TikTok ↗</a>
+            <a href="https://wa.me/628123483336" target="_blank">Whatsapp ↗</a>
+        </div>
+
+        <a href="https://wa.me/628123483336" class="footer-chat" target="_blank">
+            <span>●</span> CHAT TJAP DAOEN
+        </a>
+    </div>
+</footer>
+
+
+<!-- JAVASCRIPT -->
+<script>
+
+// FILTER PRODUK
+const filterButtons = document.querySelectorAll(".filter-btn");
+const productCards = document.querySelectorAll(".product-card");
+const searchInput = document.getElementById("searchInput");
+const noResult = document.getElementById("noResult");
+
+let currentFilter = "all";
+
+function filterProducts() {
+
+    const keyword = searchInput.value.toLowerCase().trim();
+    let visibleCount = 0;
+
+    productCards.forEach(card => {
+
+        const category = card.dataset.category;
+        const name = card.dataset.name;
+
+        const categoryMatch =
+            currentFilter === "all" || category === currentFilter;
+
+        const searchMatch = name.includes(keyword);
+
+        if (categoryMatch && searchMatch) {
+            card.style.display = "";
+            visibleCount++;
+        } else {
+            card.style.display = "none";
+        }
+
+    });
+
+    noResult.hidden = visibleCount !== 0;
+}
+
+filterButtons.forEach(button => {
+
+    button.addEventListener("click", function() {
+
+        filterButtons.forEach(btn => btn.classList.remove("active"));
+
+        this.classList.add("active");
+        currentFilter = this.dataset.filter;
+
+        filterProducts();
+
+    });
+
+});
+
+searchInput.addEventListener("input", filterProducts);
+
+
+// PILIH PRODUK
+function selectProduct(product) {
+
+    document.getElementById("orderMessage").value =
+        "Saya ingin memesan " + product + ". ";
+
+    document.getElementById("contact").scrollIntoView({
+        behavior: "smooth"
+    });
+
+}
+
+
+// FORM WHATSAPP
+document.getElementById("orderForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const name = document.getElementById("customerName").value.trim();
+    const email = document.getElementById("customerEmail").value.trim();
+    const message = document.getElementById("orderMessage").value.trim();
+
+    const adminPhone = "628123483336";
+
+    const orderText =
+        "Halo Tjap Daoen! Saya ingin melakukan pemesanan.\n\n" +
+        "Nama: " + name + "\n" +
+        "Email: " + (email || "-") + "\n" +
+        "Pesanan: " + message;
+
+    const whatsappURL =
+        "https://wa.me/" + adminPhone +
+        "?text=" + encodeURIComponent(orderText);
+
+    window.open(whatsappURL, "_blank");
+
+});
+
+
+// CEK GAMBAR
+document.querySelectorAll("img").forEach(img => {
+
+    img.addEventListener("error", function() {
+        console.error("Gambar tidak ditemukan: " + this.src);
+    });
+
+});
+
+</script>
+
+</body>
+</html>

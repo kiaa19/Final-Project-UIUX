@@ -1,0 +1,139 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F9D9CD;
+    color: #21150F;
+    min-height: 100vh;
+}
+
+/* CONTAINER */
+.produk-container {
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px 7%;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    min-height: 48px;
+    background-color: #29170F;
+    color: white;
+    border-radius: 30px;
+    padding: 12px 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 10px;
+}
+
+/* JUDUL NAVBAR */
+.navbar-brand {
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* MENU NAVBAR */
+.navbar-menu {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.navbar-menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 10px;
+    transition: .3s;
+}
+
+.navbar-menu a:hover {
+    color: #F9C5B1;
+}
+
+/* BAGIAN TABEL */
+.produk-section {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* TABEL PRODUK */
+.produk-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 10px;
+    text-align: left;
+}
+
+/* HEADER TABEL */
+.produk-table thead {
+    background-color: #EFB49D;
+}
+
+.produk-table th {
+    padding: 8px 10px;
+    font-weight: 500;
+    color: #21150F;
+}
+
+/* ISI TABEL */
+.produk-table td {
+    padding: 7px 10px;
+    border-bottom: 1px solid rgba(120, 75, 50, 0.12);
+    color: #21150F;
+}
+
+/* BARIS TABEL */
+.produk-table tbody tr {
+    transition: .2s;
+}
+
+.produk-table tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+/* TOMBOL LIHAT */
+.produk-table td a {
+    color: #21150F;
+    text-decoration: none;
+    font-size: 10px;
+}
+
+.produk-table td a:hover {
+    color: #9B591C;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+
+    .produk-container {
+        padding: 15px;
+    }
+
+    .navbar {
+        padding: 12px;
+    }
+
+    .navbar-brand {
+        font-size: 10px;
+    }
+
+    .navbar-menu {
+        gap: 8px;
+    }
+
+    .produk-table {
+        min-width: 500px;
+    }
+}
